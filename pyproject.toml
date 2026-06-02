@@ -1,0 +1,23 @@
+[project]
+name = "airdrop-task-checklist-generator"
+version = "0.1.0"
+description = "A CLI that generates practical crypto airdrop task checklists with cost and risk controls."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Xia Tian"}]
+dependencies = []
+
+[project.scripts]
+airdrop-checklist = "airdrop_task_checklist.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
