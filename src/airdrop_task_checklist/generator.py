@@ -111,9 +111,7 @@ def render_markdown(checklist: Checklist) -> str:
     lines.extend(f"- {item}" for item in checklist.risks)
     lines.extend(["", "## Follow-up cadence"])
     lines.extend(f"- {item}" for item in checklist.cadence)
-    return "
-".join(lines) + "
-"
+    return "\n".join(lines) + "\n"
 
 
 def to_dict(checklist: Checklist) -> dict:
