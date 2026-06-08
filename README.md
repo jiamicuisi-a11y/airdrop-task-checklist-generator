@@ -1,16 +1,20 @@
 # Airdrop Task Checklist Generator
 
-A dependency-free Python CLI that generates practical crypto airdrop participation checklists.
+> A dependency-free CLI for turning crypto airdrop / launch / campaign ideas into practical task plans.
 
-It is built for researchers who want to quickly turn a project type into a structured plan with:
+Airdrop participation usually fails in two ways: doing random tasks with no evidence, or over-spending gas/time on campaigns with unclear upside. This tool creates a structured checklist so each project can be approached with a cost mode, evidence plan, risk controls, and follow-up cadence.
 
-- low-cost task suggestions
-- evidence to save
-- risk controls
-- weekly follow-up cadence
-- Markdown or JSON output
+## What it generates
 
-## Install
+| Section | Purpose |
+|---|---|
+| Project profile | Capture project type, ecosystem, and cost mode |
+| Task checklist | Turn campaign type into concrete low-cost actions |
+| Evidence to save | Make later verification and review easier |
+| Risk controls | Avoid phishing, wallet exposure, and over-spending |
+| Follow-up cadence | Keep promising campaigns alive without daily chaos |
+
+## Quick start
 
 ```bash
 git clone https://github.com/jiamicuisi-a11y/airdrop-task-checklist-generator.git
@@ -18,13 +22,17 @@ cd airdrop-task-checklist-generator
 python -m pip install -e .
 ```
 
-## Quick start
+Generate a checklist:
 
 ```bash
-airdrop-checklist generate --project "ExampleChain" --type testnet --ecosystem mantle
+airdrop-checklist generate \
+  --project "ExampleChain" \
+  --type testnet \
+  --ecosystem mantle \
+  --cost low
 ```
 
-Output example:
+Example output:
 
 ```markdown
 # ExampleChain Airdrop Checklist
@@ -38,7 +46,7 @@ Output example:
 - [ ] Verify official website, docs, and X account
 - [ ] Create or connect a dedicated test wallet
 - [ ] Complete faucet, bridge, swap, and feedback tasks
-...
+- [ ] Save proof: screenshots, wallet address, tx links, task URLs
 ```
 
 ## Commands
@@ -71,6 +79,15 @@ airdrop-checklist types
 - `social`
 - `general`
 
+## Suggested workflow
+
+1. Start with low-cost campaigns only.
+2. Verify official links before connecting a wallet.
+3. Use a dedicated wallet when possible.
+4. Save evidence immediately after each task.
+5. Review weekly instead of constantly checking hype.
+6. Stop when cost, uncertainty, or wallet risk exceeds the expected upside.
+
 ## Development
 
 ```bash
@@ -81,4 +98,4 @@ ruff check .
 
 ## Disclaimer
 
-This is a research and task-planning utility. It is not financial advice and does not automate wallet actions.
+This is a research and task-planning utility. It does not automate wallet actions, bypass campaign rules, or provide financial advice.
